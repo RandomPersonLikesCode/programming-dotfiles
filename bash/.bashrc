@@ -21,10 +21,10 @@ alias gc="g commit"
 alias gp="g push"
 alias gs="g status"
 
-alias cg="cargo"
-alias cgb="cg build"
-alias cgr="cg run"
-alias cgc="cg check"
+alias od="odin"
+alias odb="od build"
+alias odr="od run"
+alias odc="od check"
 
 e() {
   $EDITOR "$@"
