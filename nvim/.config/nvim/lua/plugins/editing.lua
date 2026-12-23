@@ -10,6 +10,10 @@ return {
     "saghen/blink.cmp",
     version = "1.*",
 
+    dependencies = {
+      "rafamadriz/friendly-snippets"
+    },
+
     opts = {
       keymap = {
         preset = "default"
@@ -26,7 +30,7 @@ return {
       },
 
       sources = {
-        default = {"lsp", "path", "buffer"}
+        default = {"lsp", "path", "buffer", "snippets"}
       },
 
       fuzzy = {implementation = "prefer_rust_with_warning"}

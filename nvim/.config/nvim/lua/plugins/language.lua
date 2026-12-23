@@ -16,7 +16,7 @@ return {
         "glsl",
         "xml",
         "bash",
-        "odin"
+        "java"
       })
     end
   },
@@ -33,5 +33,5 @@ return {
         timeout_ms = 1000
       }
     }
-  }
+  },
 }

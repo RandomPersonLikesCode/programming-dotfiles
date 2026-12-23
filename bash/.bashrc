@@ -21,11 +21,6 @@ alias gc="g commit"
 alias gp="g push"
 alias gs="g status"
 
-alias od="odin"
-alias odb="od build"
-alias odr="od run"
-alias odc="od check"
-
 e() {
   $EDITOR "$@"
   echo -ne "\e[3 q"
